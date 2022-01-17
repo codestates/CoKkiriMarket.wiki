@@ -5,12 +5,9 @@
 - 기획
   - [Requirements](https://github.com/codestates/CoKkiriMarket/wiki/Requirements)
   - [DB schema](https://github.com/codestates/CoKkiriMarket/wiki/DB-Schema)
-  - [Prototype](https://github.com/codestates/Memory.log-Client/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/CoKkiriMarket/wiki/wireframe)
-  - [UI Design](https://github.com/codestates/Memory.log-Client/wiki/UI-Design)
   - [Final App View](https://github.com/codestates/Memory.log-Client/wiki/Final-App-Screen)
   - [API](https://github.com/codestates/Memory.log-Client/wiki/API-Documents)
-  - [FlowChart](https://github.com/codestates/Memory.log-Client/wiki/Flow-Chart)
 
 - [기술 레퍼런스](https://github.com/codestates/Memory.log-Client/wiki/References)
 
