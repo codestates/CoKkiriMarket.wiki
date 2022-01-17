@@ -7,7 +7,7 @@
 <details>
 <summary>김준영</summary>
 <ul>
-<li><a href=""><img src=""></a></li>
+<li><a href="" alt="1"><img src="" alt="1"></a></li>
   <li>Position: Front-end</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
