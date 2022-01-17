@@ -7,7 +7,7 @@
   - [DB schema](https://github.com/codestates/CoKkiriMarket/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/CoKkiriMarket/wiki/wireframe)
   - [Final App View](https://github.com/codestates/CoKkiriMarket/wiki/Final-App-View)
-  - [API](https://github.com/codestates/Memory.log-Client/wiki/API-Documents)
+  - [API](https://github.com/codestates/CoKkiriMarket/wiki/API)
   - [FlowChart](https://github.com/codestates/CoKkiriMarket/wiki/FlowChart)
 
 - [기술 레퍼런스](https://github.com/codestates/Memory.log-Client/wiki/References)
