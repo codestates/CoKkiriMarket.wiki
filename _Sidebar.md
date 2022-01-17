@@ -10,4 +10,4 @@
   - [API](https://github.com/codestates/CoKkiriMarket/wiki/API)
   - [FlowChart](https://github.com/codestates/CoKkiriMarket/wiki/FlowChart)
 
-- [기술 레퍼런스](https://github.com/codestates/Memory.log-Client/wiki/References)
+- [기술 레퍼런스](https://github.com/codestates/CoKkiriMarket/wiki/reference)
