@@ -1,4 +1,4 @@
-- [홈](https://github.com/codestates/CoKkiriMarket/wiki/%ED%99%88)
+- [홈](https://github.com/codestates/CoKkiriMarket/wiki)
 - 팀
   - [Worklog](https://github.com/codestates/CoKkiriMarket/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/CoKkiriMarket/wiki/Team-Rule)
