@@ -6,7 +6,6 @@
   - [Requirements](https://github.com/codestates/CoKkiriMarket/wiki/Requirements)
   - [DB schema](https://github.com/codestates/CoKkiriMarket/wiki/DB-Schema)
   - [Wireframe](https://github.com/codestates/CoKkiriMarket/wiki/wireframe)
-  - [UI Design](https://github.com/codestates/Memory.log-Client/wiki/UI-Design)
   - [Final App View](https://github.com/codestates/CoKkiriMarket/wiki/Final-App-View)
   - [API](https://github.com/codestates/Memory.log-Client/wiki/API-Documents)
   - [FlowChart](https://github.com/codestates/Memory.log-Client/wiki/Flow-Chart)
