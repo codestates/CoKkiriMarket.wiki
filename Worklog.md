@@ -1,1 +1,37 @@
-작성 중
+
+<h1> 어떤 일을 하였나요?  </h1>
+토글을 클릭해주세요! 
+<br>
+<br>
+<br>
+<details>
+<summary>김준영</summary>
+<ul>
+<li><a href=""><img src=""></a></li>
+  <li>Position: Front-end</li>
+  <li>Stack: </li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>업무1</li>
+      <li>업무2</li>
+      <li>업무3</li>
+      <li>업무4</li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Front</strong>
+    <ul>
+      <li>업무1</li>
+      <li>업무2</li>
+      <li>업무3</li>
+      <li>업무4</li>
+    </ul>
+  </li>  
+</ul>
+<ul>
+</details>
+<br>
