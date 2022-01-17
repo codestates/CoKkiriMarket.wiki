@@ -1,7 +1,7 @@
 - [홈](https://github.com/codestates/CoKkiriMarket/wiki/%ED%99%88)
 - 팀
   - [Worklog](https://github.com/codestates/CoKkiriMarket/wiki/Worklog)
-  - [Team Rule](https://github.com/codestates/CoKkiriMarket/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EA%B7%9C%EC%B9%99)
+  - [Team Rule](https://github.com/codestates/CoKkiriMarket/wiki/Team-Rule)
 - 기획
   - [Requirements](https://github.com/codestates/CoKkiriMarket/wiki/Requirements)
   - [DB schema](https://github.com/codestates/CoKkiriMarket/wiki/DB-Schema)
