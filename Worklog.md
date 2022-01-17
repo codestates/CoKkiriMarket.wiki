@@ -35,3 +35,99 @@
 <ul>
 </details>
 <br>
+
+<details>
+<summary>박다현</summary>
+<ul>
+<li><a href="" alt="1">깃허브<img src="" alt="1"></a></li>
+  <li>Position: Front-end</li>
+  <li>Stack: </li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>업무1</li>
+      <li>업무2</li>
+      <li>업무3</li>
+      <li>업무4</li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Back-end</strong>
+    <ul>
+      <li>업무1</li>
+      <li>업무2</li>
+      <li>업무3</li>
+      <li>업무4</li>
+    </ul>
+  </li>  
+</ul>
+<ul>
+</details>
+<br>
+
+<details>
+<summary>박예린</summary>
+<ul>
+<li><a href="" alt="1">깃허브<img src="" alt="1"></a></li>
+  <li>Position: Front-end</li>
+  <li>Stack: </li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>업무1</li>
+      <li>업무2</li>
+      <li>업무3</li>
+      <li>업무4</li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Front-end</strong>
+    <ul>
+      <li>업무1</li>
+      <li>업무2</li>
+      <li>업무3</li>
+      <li>업무4</li>
+    </ul>
+  </li>  
+</ul>
+<ul>
+</details>
+<br>
+
+<details>
+<summary>장호진</summary>
+<ul>
+<li><a href="" alt="1">깃허브<img src="" alt="1"></a></li>
+  <li>Position: Front-end</li>
+  <li>Stack: </li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>업무1</li>
+      <li>업무2</li>
+      <li>업무3</li>
+      <li>업무4</li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Back-end</strong>
+    <ul>
+      <li>업무1</li>
+      <li>업무2</li>
+      <li>업무3</li>
+      <li>업무4</li>
+    </ul>
+  </li>  
+</ul>
+<ul>
+</details>
+<br>
