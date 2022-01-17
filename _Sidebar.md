@@ -11,5 +11,3 @@
   - [FlowChart](https://github.com/codestates/CoKkiriMarket/wiki/FlowChart)
 
 - [기술 레퍼런스](https://github.com/codestates/Memory.log-Client/wiki/References)
-
-- [SideBar Guide Reference](https://github.com/codestates/Memory.log-Client/wiki/SideBar-,-Guide-Reference)
