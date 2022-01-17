@@ -1,4 +1,4 @@
-[wireframe] (https://www.figma.com/file/ezVawiINid3djQtOvIZXf3/2-week-project?node-id=0%3A1)
+[wireframe](https://www.figma.com/file/ezVawiINid3djQtOvIZXf3/2-week-project?node-id=0%3A1)
 
 
 ![wireframe](https://imagedelivery.net/BOKuAiJyROlMLXwCcBYMqQ/1c226f34-4b2f-464f-39c3-7421cb20e100/public)
