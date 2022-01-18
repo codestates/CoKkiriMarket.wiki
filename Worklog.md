@@ -15,20 +15,16 @@
       <li>
     <strong>Basic</strong>
     <ul>
-      <li>업무1</li>
-      <li>업무2</li>
-      <li>업무3</li>
-      <li>업무4</li>
+      <li>Figma를 활용한 와이어프레임 작성</li>
       </li>
     </ul>
 <ul>
 <li>
     <strong>Front</strong>
     <ul>
-      <li>업무1</li>
-      <li>업무2</li>
-      <li>업무3</li>
-      <li>업무4</li>
+      <li>OAuth 2.0 통한 클라이언트 로그인 구현</li>
+      <li>JWT 토큰을 활용한 로그인 기능 구현</li>
+      <li>socket.io를 활용한 채팅 기능 구현</li>
     </ul>
   </li>  
 </ul>
