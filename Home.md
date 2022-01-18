@@ -1,3 +1,7 @@
+<img src="https://img.shields.io/badge/김준영-green?style=plastic&logo=GitHub&logoColor=green"/>
+
+
+
 # 프로젝트 소개
 
 ## LOGO
