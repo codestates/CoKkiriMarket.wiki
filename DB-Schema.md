@@ -1,2 +1,2 @@
 DB-Schema
-![DB-Schema](https://imagedelivery.net/BOKuAiJyROlMLXwCcBYMqQ/791d97ac-f6e0-4745-fb40-8af055a60900/public)
+![DB-Schema](https://imagedelivery.net/BOKuAiJyROlMLXwCcBYMqQ/d400c868-2869-4462-27ef-8fa4f96a6500/public)
