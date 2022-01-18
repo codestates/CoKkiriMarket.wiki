@@ -127,7 +127,7 @@
 <li>
     <strong>Back-end</strong>
     <ul>
-      <li>업무1</li>
+      <li>cloudflare 서버사이드 api 설정</li>
       <li>업무2</li>
       <li>업무3</li>
       <li>업무4</li>
