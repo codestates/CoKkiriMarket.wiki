@@ -7,7 +7,7 @@
 <details>
 <summary>김준영</summary>
 <ul>
-<li><a href="https://github.com/candymask0712" alt="1">깃허브<img src="https://img.shields.io/badge/Github-kimjunyoung-red?style=plastic&logo=GitHub&logoColor=red"/></a></li>
+<li><a href="https://github.com/candymask0712" alt="1"><img src="https://img.shields.io/badge/Github-kimjunyoung-red?style=plastic&logo=GitHub&logoColor=red"/></a></li>
   <li>Position: Front-end</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
