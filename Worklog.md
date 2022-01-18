@@ -110,24 +110,24 @@
 <summary>장호진</summary>
 <ul>
 <li><a href="https://github.com/onewithtruth" alt="1">깃허브<img src="" alt="1"></a></li>
-  <li>Position: Front-end</li>
-  <li>Stack: </li>
+  <li>Position: Back-end</li>
+  <li>Stack: React Native, NODE js, EXPRESS, MYSql, Sequelize, React-Hooks, </li>
   <li><span>Contributions</span>
     <ul>
       <li>
     <strong>Basic</strong>
     <ul>
-      <li>업무1</li>
-      <li>업무2</li>
-      <li>업무3</li>
-      <li>업무4</li>
+      <li>아이디어 기획</li>
+      <li>work flow 기획</li>
+      <li>application data flow 기획</li>
+      <li></li>
       </li>
     </ul>
 <ul>
 <li>
     <strong>Back-end</strong>
     <ul>
-      <li>cloudflare 서버사이드 api 설정</li>
+      <li>OAuth 2.0 구성</li>
       <li>업무2</li>
       <li>업무3</li>
       <li>업무4</li>
