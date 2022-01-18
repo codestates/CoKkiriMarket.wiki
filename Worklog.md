@@ -41,7 +41,7 @@
 <details>
 <summary>박다현</summary>
 <ul>
-<li><a href="https://github.com/dahyeon11" alt="1">깃허브<img src="" alt="1"></a></li>
+<li><a href="https://github.com/dahyeon11" alt="1"><img src="https://img.shields.io/badge/Github-parkdahyun-green?style=plastic&logo=GitHub&logoColor=green"/></a></li>
   <li>Position: Front-end</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
@@ -70,7 +70,7 @@
 <details>
 <summary>박예린</summary>
 <ul>
-<li><a href="https://github.com/lvest" alt="1">깃허브<img src="" alt="1"></a></li>
+<li><a href="https://github.com/lvest" alt="1"><img src="https://img.shields.io/badge/Github-parkyerin-red?style=plastic&logo=GitHub&logoColor=red"/></a></li>
   <li>Position: Front-end</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
@@ -104,7 +104,7 @@
 <details>
 <summary>장호진</summary>
 <ul>
-<li><a href="https://github.com/onewithtruth" alt="1">깃허브<img src="" alt="1"></a></li>
+<li><a href="https://github.com/onewithtruth" alt="1"><img src="https://img.shields.io/badge/Github-janghojin-green?style=plastic&logo=GitHub&logoColor=green"/></a></li>
   <li>Position: Back-end</li>
   <li>Stack: React Native, NODE js, EXPRESS, MYSql, Sequelize, React-Hooks, </li>
   <li><span>Contributions</span>
