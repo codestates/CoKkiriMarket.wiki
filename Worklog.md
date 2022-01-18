@@ -49,20 +49,15 @@
       <li>
     <strong>Basic</strong>
     <ul>
-      <li>업무1</li>
-      <li>업무2</li>
-      <li>업무3</li>
-      <li>업무4</li>
+      <li>Swagger를 이용해 API 문서 작성</li>
+      <li>도메인 구입 및 HTTPS 최초 배포</li>
       </li>
     </ul>
 <ul>
 <li>
     <strong>Back-end</strong>
     <ul>
-      <li>업무1</li>
-      <li>업무2</li>
-      <li>업무3</li>
-      <li>업무4</li>
+      <li>JWT 인증 구현</li>
     </ul>
   </li>  
 </ul>
