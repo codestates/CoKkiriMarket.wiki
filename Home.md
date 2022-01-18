@@ -1,10 +1,3 @@
-<img src="https://img.shields.io/badge/Github-kimjunyoung-red?style=plastic&logo=GitHub&logoColor=red"/>
-<img src="https://img.shields.io/badge/Github-parkyerin-red?style=plastic&logo=GitHub&logoColor=red"/>
-<img src="https://img.shields.io/badge/Github-parkdahyun-green?style=plastic&logo=GitHub&logoColor=green"/>
-<img src="https://img.shields.io/badge/Github-janghojin-green?style=plastic&logo=GitHub&logoColor=green"/>
-
-
-
 # 프로젝트 소개
 
 ## LOGO
