@@ -1,4 +1,4 @@
-<img src="https://img.shields.io/badge/김준영-green?style=plastic&logo="GitHub"&logoColor=green"/>
+<img src="https://img.shields.io/badge/Github-kimjunyoung-green?style=plastic&logo=GitHub&logoColor=green"/>
 
 
 
