@@ -75,19 +75,12 @@
     <strong>Basic</strong>
     <ul>
       <li>wireframe 작성</li>
-      <li>업무2</li>
-      <li>업무3</li>
-      <li>업무4</li>
       </li>
     </ul>
 <ul>
 <li>
     <strong>Front-end</strong>
     <ul>
-      <li>업무1</li>
-      <li>업무2</li>
-      <li>업무3</li>
-      <li>업무4</li>
     </ul>
   </li>  
 </ul>
