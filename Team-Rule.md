@@ -108,10 +108,12 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 ## 버전 통일 
 - Node v12.18.2 
 - NPM v6.14.5
-- React
-- Express
-- MySQL
-- Socket.io
+- React v17.0.2
+- Express v4.17.2
+- MySQL v8.0.27
+- Socket.io-client v4.4.1
+- Socket.io v4.4.1
+
 
 ## 팀 규칙
 - 정규 시간 오전 9시 ~ 오후 6시
