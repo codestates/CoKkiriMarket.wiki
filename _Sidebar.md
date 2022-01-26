@@ -9,5 +9,6 @@
   - [Final App View](https://github.com/codestates/CoKkiriMarket/wiki/Final-App-View)
   - [API](https://github.com/codestates/CoKkiriMarket/wiki/API)
   - [FlowChart](https://github.com/codestates/CoKkiriMarket/wiki/FlowChart)
+  - [Admin Page](https://github.com/codestates/CoKkiriMarket/wiki/Admin-Page)
 
 - [기술 레퍼런스](https://github.com/codestates/CoKkiriMarket/wiki/reference)
