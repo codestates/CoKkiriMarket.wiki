@@ -1,1 +1,1 @@
-![diagram](https://imagedelivery.net/BOKuAiJyROlMLXwCcBYMqQ/1d603f6f-234f-4c55-7a39-b41794e7a200/public)
+![플로우차트](https://github.com/codestates/CoKkiriMarket/blob/9b9247baf4845fabedeb596c2e4508e32b6a8f43/readme/Untitled%20Diagram.drawio%20(2).png)
