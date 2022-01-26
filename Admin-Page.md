@@ -1,1 +1,1 @@
-1
+![admin page1](https://github.com/codestates/CoKkiriMarket/blob/9335be01cf43de235e9c147df983545a7b2fb813/readme/adminpage1.png)
