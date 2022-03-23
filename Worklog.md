@@ -104,17 +104,12 @@
       <li>아이디어 기획</li>
       <li>work flow 기획</li>
       <li>application data flow 기획</li>
-      <li></li>
-      </li>
     </ul>
 <ul>
 <li>
     <strong>Back-end</strong>
     <ul>
       <li>OAuth 2.0 구성</li>
-      <li>업무2</li>
-      <li>업무3</li>
-      <li>업무4</li>
     </ul>
   </li>  
 </ul>
