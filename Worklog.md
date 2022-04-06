@@ -81,6 +81,10 @@
 <li>
     <strong>Front-end</strong>
     <ul>
+      <li>로그인 상태에 따른 글쓰기 버튼 노출 여부 구분</li>
+      <li>게시글 등록, 수정, 삭제 기능</li>
+      <li>상품 검색 페이지 (카테고리 검색)</li>
+      <li>Socket.IO를 활용한 채팅 기능 구현</li>
     </ul>
   </li>  
 </ul>
