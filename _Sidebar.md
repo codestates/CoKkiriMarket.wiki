@@ -5,8 +5,7 @@
 - 기획
   - [Requirements](https://github.com/codestates/CoKkiriMarket/wiki/Requirements)
   - [DB schema](https://github.com/codestates/CoKkiriMarket/wiki/DB-Schema)
-  - [Wireframe](https://github.com/codestates/CoKkiriMarket/wiki/wireframe)
-  - [API](https://github.com/codestates/CoKkiriMarket/wiki/API)
+  - [entity structure](https://github.com/codestates/CoKkiriMarket/wiki/entity-structure)
+  - [API DOC](https://github.com/codestates/CoKkiriMarket/wiki/API-doc)
   - [FlowChart](https://github.com/codestates/CoKkiriMarket/wiki/FlowChart)
-  - [Admin Page](https://github.com/codestates/CoKkiriMarket/wiki/Admin-Page)
 
